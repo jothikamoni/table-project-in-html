@@ -1,0 +1,184 @@
+img{
+    height: 90px;
+    width:90px;
+
+}
+table{
+    height: 500px;
+    width: 500px;
+}
+td{
+    font-size: larger;
+    font-weight: 400;
+}
+.c{
+    background-color: blueviolet;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: medium;
+    font-weight: 400;
+}
+.one{
+    background-color: aquamarine;
+}
+a{
+    color:brown;
+}
+.two{
+    background-color: rgb(226, 43, 98);
+}
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@1,600&display=swap');
+
+.python{
+    background-color: hsl(121, 38%, 45%);
+     font-family: "Nunito", sans-serif;
+  font-style: normal;
+  font-size: medium;
+}
+.three{
+    background-color: chartreuse;
+}
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+.js{
+     font-family: "Lato", sans-serif;
+    background-color: rgb(165, 42, 95);
+    font-weight: 600;
+    font-size:x-large ;
+
+}
+.love{
+    background-color: cadetblue;
+}
+.box{
+    background-color: #852065a6;
+}
+#four{
+    background: #531717;
+}
+@import url('https://fonts.googleapis.com/css2?family=Bungee&display=swap');
+#jbabu{
+    background-color: #3a2e8d;
+     font-family: "Bungee", sans-serif;
+     font-weight: 400;
+     font-size: small;
+}
+.color{
+    background-color: #531717;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 300;
+    font-display: fallback;
+}
+.green{
+    background-color: darkmagenta;
+}
+.ball{
+    background-color: crimson;
+    font-weight: 700;
+    font-variant: small-caps;
+ font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+.fuso{
+    background-color: deeppink;
+    font-style: italic;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+#deepu{
+    background-color: hsla(61, 55%, 45%, 0.978);
+}
+.hii{
+    background-color: beige;
+    font-family: monospace;
+    font-weight: 400;
+    font-style: oblique;
+    font-variant: small-caps;
+}
+.ami{
+      background-color: rgb(131, 131, 38);
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 400;
+    font-style: oblique;
+    font-variant: small-caps;}
+    @import url('https://fonts.googleapis.com/css2?family=Betania+Patmos+In&display=swap');
+
+.jo{
+   background-color: #f45dc67b;
+    font-family:"Betania Patmos In", cursive;
+    font-style: oblique;
+    font-variant: small-caps;
+}
+.kk{
+    background-color: cornflowerblue;
+    font-size: smaller;
+    font-style: italic;
+}
+#hio{
+    background-color: #48a3b3cf;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 500;
+    font-variant: uppercase;
+}
+.kill{
+    background-color: darkslateblue;
+}
+.yt{
+     background-color: hsla(246, 43%, 49%, 0.812);
+     font-weight: 600;
+     font-style: normal;
+     font-family: 'Courier New', Courier, monospace;
+}
+.insta{
+    background-color: #27c68e4e;
+    font-style: oblique;
+    font-weight: 400;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.hh{
+    background-color: fuchsia;
+}
+#red{
+    background-color: darkgreen;
+    font-style:italic;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.css{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-style: italic;
+    font-size: small;
+    font-weight: bold;
+    background-color: rgba(37, 174, 174, 0.829);
+}
+.cs{
+    background-color: darkgoldenrod;
+
+}
+.sq{
+    background-color: grey;
+    background: #772e2e;
+    font-weight: 700;
+    font-style: italic;
+    font-family: fantasy;
+}
+.sql{
+    background-color: darkmagenta;
+    font-family:cursive;
+    font-weight: 500;
+    font-display: auto;
+}
+.query{
+    background-color: rgb(128, 70, 194);
+}
+@import url('https://fonts.googleapis.com/css2?family=Bungee&display=swap');
+.add{
+    background-color: #c10d0d;
+    background: #2c1778;
+    font-family: "Bungee", sans-serif;
+    font-weight: bold;
+}
+.i{
+    background-color: hsl(110, 87%, 40%);
+    background: hsl(334, 68%, 28%);
+    font-family: "Bungee", sans-serif;
+    font-weight: bold;
+}
+.bat{
+    background-color: aquamarine;
+}
